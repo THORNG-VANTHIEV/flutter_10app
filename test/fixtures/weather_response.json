@@ -1,0 +1,11 @@
+{
+  "latitude": 11.55,
+  "longitude": 104.91,
+  "timezone": "Asia/Phnom_Penh",
+  "current": {
+    "time": "2026-07-22T10:15",
+    "temperature_2m": 31.4,
+    "wind_speed_10m": 8.7,
+    "weather_code": 2
+  }
+}
